@@ -33,7 +33,7 @@ Uygulama; kitap, öğrenci, yazar, yayınevi, fakülte/bölüm ve ödünç (eman
 ## 📁 Proje Yapısı
 
 ```
-libraryOtomation/
+libraryOtomation/libraryOtomation/
 ├── src/
 │   ├── userInterface/   # Swing ekranları (.java + .form), giriş noktası: mainScreen
 │   ├── Services/        # İş mantığı ve SQL sorguları, DBConnector, texts (arayüz metinleri)
@@ -54,6 +54,12 @@ libraryOtomation/
 
 ## 🚀 Kurulum ve Çalıştırma
 
+Aşağıdaki komutlar proje klasöründe çalıştırılır:
+
+```bash
+cd libraryOtomation/libraryOtomation
+```
+
 ### Gereksinimler
 - JDK 8 veya üstü
 - MySQL / MariaDB sunucusu
@@ -72,7 +78,7 @@ Dökümde örnek veriler vardır. Örnek memur girişi: kullanıcı adı `Cestny
 
 ### 2. Bağlantı ayarını kontrol et
 
-Bağlantı bilgileri [src/Services/DBConnector.java](src/Services/DBConnector.java) içinde sabit olarak yazılıdır:
+Bağlantı bilgileri [src/Services/DBConnector.java](libraryOtomation/libraryOtomation/src/Services/DBConnector.java) içinde sabit olarak yazılıdır:
 
 ```java
 DriverManager.getConnection(
@@ -110,4 +116,4 @@ Depo: <https://github.com/CestnyTR/JavaLibraryOtomation>
 
 ## 📄 Lisans
 
-Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
+Bu proje [MIT Lisansı](libraryOtomation/libraryOtomation/LICENSE) ile lisanslanmıştır.
