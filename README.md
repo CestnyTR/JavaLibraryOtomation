@@ -116,4 +116,4 @@ Depo: <https://github.com/CestnyTR/JavaLibraryOtomation>
 
 ## 📄 Lisans
 
-Bu proje [MIT Lisansı](libraryOtomation/libraryOtomation/LICENSE) ile lisanslanmıştır.
+Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
