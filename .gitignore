@@ -1,0 +1,44 @@
+# --- NetBeans / Ant derleme çıktıları ---
+build/
+dist/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# NetBeans kullanıcıya özel ayarlar
+**/nbproject/private/
+*.orig
+
+# --- Java derlenmiş dosyalar ---
+*.class
+
+# --- Arşivler (kaynak kodun sıkıştırılmış kopyaları) ---
+*.rar
+*.zip
+*.7z
+
+# --- Aynı dosyaların eski kopyaları (asılları libraryOtomation/libraryOtomation/ içinde) ---
+libraryOtomation/addition/
+libraryOtomation/dataBase/
+
+# --- Log ve geçici dosyalar ---
+*.log
+*.tmp
+*.bak
+*~
+~$*
+
+# --- IDE / editör dosyaları ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# --- İşletim sistemi dosyaları ---
+.DS_Store
+Thumbs.db
+desktop.ini

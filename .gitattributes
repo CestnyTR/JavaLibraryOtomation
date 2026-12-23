@@ -1,0 +1,17 @@
+# Satır sonlarını depoda LF olarak normalize et
+* text=auto eol=lf
+
+# Windows betikleri CRLF kalsın
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# İkili dosyalar
+*.jar  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.ico  binary
+*.rar  binary
+*.zip  binary
+*.docx binary

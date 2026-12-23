@@ -1,0 +1,50 @@
+# --- NetBeans / Ant derleme çıktıları ---
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# NetBeans kullanıcıya özel ayarlar (paylaşılmamalı)
+nbproject/private/
+nbproject/*.orig
+
+# --- Java derlenmiş dosyalar ---
+*.class
+
+# Paketlenmiş arşivler (dist/ altında zaten üretiliyor)
+*.jar
+*.war
+*.ear
+*.nar
+
+# Projenin harici kütüphaneleri depoda tutulur (NetBeans classpath'i bunlara bakar)
+!lib/*.jar
+
+# --- Log ve geçici dosyalar ---
+*.log
+*.tmp
+*.bak
+*~
+
+# --- IDE / editör dosyaları ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# Arşivler
+*.rar
+*.zip
+
+# --- İşletim sistemi dosyaları ---
+.DS_Store
+Thumbs.db
+
+# --- Hassas veriler ---
+# Gerçek veritabanı bağlantı bilgileri (şifre, host vb.) commit'lenmemeli
+*.local.properties
